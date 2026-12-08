@@ -56,7 +56,9 @@ python3 -m unittest discover -s tests -v
 - 36/36 automated tests passed.
 - 3/3 PC saves from 2022 matched their original MD5 digests ([Speedrun.com](https://www.speedrun.com/the_quarry/resources)).
 
-Loading modified saves in-game has not been retested.## Related project
+Loading modified saves in-game has not been retested.
+
+## Related project
 
 [QuarrySaveManager](https://github.com/coreynguyen/QuarrySaveManager) — save editing and format documentation.
 
