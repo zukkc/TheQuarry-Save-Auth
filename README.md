@@ -4,6 +4,8 @@ A lightweight Python utility for verifying and regenerating the MD5 digest of Th
 
 Requires Python 3.10+. No external dependencies.
 
+This tool only repairs the save digest; it does not edit save contents or perform checkpoint rollback.
+
 ## Usage
 
 Verify a save without modifying it:
