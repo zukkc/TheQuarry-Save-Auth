@@ -53,9 +53,10 @@ Originally reverse-engineered in August 2026 during checkpoint rollback experime
 python3 -m unittest discover -s tests -v
 ```
 
-36 automated tests passed using synthetic fixtures. The current version has not been retested in-game.
+- 36/36 automated tests passed.
+- 3/3 PC saves from 2022 matched their original MD5 digests ([Speedrun.com](https://www.speedrun.com/the_quarry/resources)).
 
-## Related project
+Loading modified saves in-game has not been retested.## Related project
 
 [QuarrySaveManager](https://github.com/coreynguyen/QuarrySaveManager) — save editing and format documentation.
 
