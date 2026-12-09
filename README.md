@@ -47,6 +47,30 @@ Only the trailing digest is replaced. The save body remains unchanged.
 
 Originally reverse-engineered in August 2026 during checkpoint rollback experiments.
 
+## Checkpoint rollback
+
+`quarry_save_tool.py` provides checkpoint manipulation with automatic digest repair:
+
+```sh
+# List all checkpoints in a save
+python3 quarry_save_tool.py SaveGame0.sav --list
+
+# Rollback to checkpoint N (keeps first N, removes the rest)
+python3 quarry_save_tool.py SaveGame0.sav --rollback 5
+
+# Recalculate MD5 digest only
+python3 quarry_save_tool.py SaveGame0.sav --fix-auth
+```
+
+**What it does:**
+- Parses The Quarry save structure (magic `0x53602673`)
+- Lists checkpoint sections with map name, act name, and compression stats
+- Rolls back to any earlier checkpoint by truncating sections
+- Automatically updates JSON metadata (`currentChapter`, `currentActName`, `history`)
+- Recalculates the MD5 digest using the algorithm above
+
+Pure Python 3 with stdlib only — no dependencies.
+
 ## Tests
 
 ```sh
